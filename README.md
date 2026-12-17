@@ -12,3 +12,5 @@
 - `fonts/` — шрифт IBM Plex Mono.
 
 Ссылка на репозиторий: <https://github.com/Arcada1/slozhno-sosredotochitsya-ad>
+
+Ссылка на GitHub Pages: <https://arcada1.github.io/slozhno-sosredotochitsya-ad/>
